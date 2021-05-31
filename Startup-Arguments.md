@@ -1,6 +1,5 @@
-
-## Lyricify Startup Arguments / Lyricify 启动参数
-### Get From / 获取
+## Lyricify Startup Arguments
+### Get From
 ```
 Usage:  
   Lyricify.exe -g getfrom  
@@ -14,7 +13,7 @@ Example:
   Lyricify.exe -g 0
 ```
 
-### Font / 字体
+### Font
 ```
 Usage:  
   Lyricify.exe -font font  
