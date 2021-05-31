@@ -1,7 +1,15 @@
-## English Version
-### Introduction
+## English
 
-* [About Lyricify](https://github.com/WXRIW/Lyricify-App/wiki)
+### Introduction
+* [About Lyricify](https://github.com/WXRIW/Lyricify-App/wiki/About-Lyricify)
 
 ### Settings
 * [Startup Arguments](https://github.com/WXRIW/Lyricify-App/wiki/Startup-Arguments)
+
+## 简体中文
+
+### 介绍
+* [关于 Lyricify](https://github.com/WXRIW/Lyricify-App/wiki/关于-Lyricify)
+
+### 设置
+* [启动参数](https://github.com/WXRIW/Lyricify-App/wiki/启动参数)
