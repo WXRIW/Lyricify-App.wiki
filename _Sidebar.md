@@ -16,3 +16,4 @@
 
 ### 设置
 * [启动参数](https://github.com/WXRIW/Lyricify-App/wiki/启动参数)
+* [全局快捷键](https://github.com/WXRIW/Lyricify-App/wiki/全局快捷键)
