@@ -20,7 +20,20 @@ Usage:
   font:  
     sf: San Francisco  
     segoe: Segoe UI
-  There are more for you to discover!  
+  all supported argument:
+    googlesans
+    googlesansthin
+    sanfrancisco
+    onerepublic
+    courier
+    consolas
+    dengxian
+    eurostile
+    kaiti
+    segoeui
+    microsoftyahei
+    simhei
+    simsun
 Example:  
   Lyricify.exe -font sf
 ```
